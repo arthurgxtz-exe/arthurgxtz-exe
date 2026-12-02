@@ -10,13 +10,15 @@
 <tr>
 <td width="70%" valign="top">
 
-🎓 Curso <strong>Sistemas de Informação</strong> no IFNMG – Campus Januária e sou técnico em Informática para Internet.<br>
-Estudo <strong>SQL</strong> na graduação e meu próximo passo é estudar <strong>Spring Boot</strong>. Também resolvo desafios de lógica no <strong>beecrowd</strong>.
-<br><br>
+🎓 Curso <strong>Sistemas de Informação</strong> no IFNMG – Campus Januária e sou técnico em Informática para Internet.<br><br>
 
+📚 <strong>Repositórios em destaque:</strong><br>
 🎮 <a href="https://github.com/arthurgxtz-exe/GovSim"><strong>GovSim</strong></a><br>
-Simulador de gestão econômica em turnos. Uma API HTTP em Java conecta a interface web ao motor de simulação, que aplica os efeitos de decisões sobre juros, gastos e investimentos no turno atual ou nos seguintes. O repositório inclui instruções de execução e documentação de testes.<br><br>
-📚 <strong>Repositórios acadêmicos:</strong> <a href="https://github.com/arthurgxtz-exe/Programacao-Orientada-a-Objetos-POO">Java</a> e <a href="https://github.com/arthurgxtz-exe/Estrutura-de-Dados-I-e-II">C</a>.
+Simulador offline de gestão governamental em turnos, com Java, API HTTP local e interface web.<br><br>
+☕ <a href="https://github.com/arthurgxtz-exe/Programacao-Orientada-a-Objetos-POO"><strong>Programação Orientada a Objetos (POO)</strong></a><br>
+Projetos práticos e exercícios focados em classes, encapsulamento e polimorfismo em Java.<br><br>
+🧠 <a href="https://github.com/arthurgxtz-exe/Estrutura-de-Dados-I-e-II"><strong>Estrutura de Dados I & II</strong></a><br>
+Exercícios e algoritmos desenvolvidos em C durante as disciplinas de Estruturas de Dados.
 
 </td>
 <td align="center" width="30%">
@@ -33,7 +35,7 @@ Simulador de gestão econômica em turnos. Uma API HTTP em Java conecta a interf
 
 | **Linguagens** | **Ferramentas & Ambientes** | **Controle de Versão** |
 |:---------------:|:---------------------------:|:----------------------:|
-| ![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E96228?style=for-the-badge&logo=html5&logoColor=white) | ![VSCode](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87A556?style=for-the-badge&logo=linux-mint&logoColor=white)| ![Git](https://img.shields.io/badge/Git-F44D27?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white) |
+| ![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E96228?style=for-the-badge&logo=html5&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) | ![VSCode](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87A556?style=for-the-badge&logo=linux-mint&logoColor=white)| ![Git](https://img.shields.io/badge/Git-F44D27?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white) |
 
 </div>
 
