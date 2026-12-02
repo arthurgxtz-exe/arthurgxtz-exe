@@ -37,6 +37,8 @@ Exercícios e algoritmos desenvolvidos em C durante as disciplinas de Estruturas
 |:---------------:|:---------------------------:|:----------------------:|
 | ![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E96228?style=for-the-badge&logo=html5&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) | ![VSCode](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87A556?style=for-the-badge&logo=linux-mint&logoColor=white)| ![Git](https://img.shields.io/badge/Git-F44D27?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white) |
 
+![Automação com IA](https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20com%20IA-4338CA?style=for-the-badge)
+
 </div>
 
 ---
