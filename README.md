@@ -10,7 +10,7 @@
 <tr>
 <td width="70%" valign="top">
 
-🎓 Curso <strong>Sistemas de Informação</strong> no IFNMG – Campus Januária e sou técnico em Informática para Internet.<br><br>
+🎓 <strong>Sistemas de Informação</strong> · IFNMG – Campus Januária · 5º período de 8 a partir de 2027.<br><br>
 
 📚 <strong>Repositórios em destaque:</strong><br>
 🎮 <a href="https://github.com/arthurgxtz-exe/GovSim"><strong>GovSim</strong></a><br>
