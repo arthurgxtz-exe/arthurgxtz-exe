@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou o Arthur!</h1>
 
 <p align="center">
-  <em>Técnico em Informática e estudante de <strong>Bacharelado em Sistemas de Informação</strong>, apaixonado por tecnologia, lógica e desafios.</em>
+  <em><strong>Desenvolvimento back-end com Java</strong> · Sistemas de Informação no IFNMG</em>
 </p>
 
 ---
@@ -10,8 +10,8 @@
 <tr>
 <td width="70%" valign="top">
 
-🎓 Sou estudante do <strong>IFNMG – Campus Januária</strong>, cursando <strong>Sistemas de Informação</strong> e apaixonado por <strong>resolução de problemas e desenvolvimento de software</strong>.<br>
-Tenho uma base sólida como Técnico em Informática e estou sempre buscando aprimorar minhas habilidades de programação e arquitetura de sistemas. Também pratico lógica de programação resolvendo desafios no <strong>beecrowd</strong>.
+🎓 Curso <strong>Sistemas de Informação</strong> no IFNMG – Campus Januária e sou técnico em Informática para Internet.<br>
+Estudo <strong>SQL</strong> na graduação e meu próximo passo é estudar <strong>Spring Boot</strong>. Também resolvo desafios de lógica no <strong>beecrowd</strong>.
 <br><br>
 
 📚 <strong>Repositórios em destaque:</strong><br>
@@ -59,7 +59,7 @@ Exercícios e algoritmos desenvolvidos em C durante as disciplinas de Estruturas
 ## 📫 Conecte-se comigo
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arthur-ferreira-a76064166/">
+  <a href="https://www.linkedin.com/in/arthur-almeida-a76064166/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/arthurgxtz/">
@@ -75,4 +75,3 @@ Exercícios e algoritmos desenvolvidos em C durante as disciplinas de Estruturas
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=arthurgxtz-exe&color=blueviolet&style=for-the-badge" alt="Contador de visitas"/>
 </p>
-
