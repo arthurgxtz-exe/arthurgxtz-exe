@@ -14,13 +14,9 @@
 Estudo <strong>SQL</strong> na graduação e meu próximo passo é estudar <strong>Spring Boot</strong>. Também resolvo desafios de lógica no <strong>beecrowd</strong>.
 <br><br>
 
-📚 <strong>Repositórios em destaque:</strong><br>
 🎮 <a href="https://github.com/arthurgxtz-exe/GovSim"><strong>GovSim</strong></a><br>
-Simulador offline de gestão governamental em turnos, com Java, API HTTP local e interface web.<br><br>
-☕ <a href="https://github.com/arthurgxtz-exe/Programacao-Orientada-a-Objetos-POO"><strong>Programação Orientada a Objetos (POO)</strong></a><br>
-Projetos práticos e exercícios focados em classes, encapsulamento e polimorfismo em Java.<br><br>
-🧠 <a href="https://github.com/arthurgxtz-exe/Estrutura-de-Dados-I-e-II"><strong>Estrutura de Dados I & II</strong></a><br>
-Exercícios e algoritmos desenvolvidos em C durante as disciplinas de Estruturas de Dados.
+Simulador de gestão econômica em turnos. Uma API HTTP em Java conecta a interface web ao motor de simulação, que aplica os efeitos de decisões sobre juros, gastos e investimentos no turno atual ou nos seguintes. O repositório inclui instruções de execução e documentação de testes.<br><br>
+📚 <strong>Repositórios acadêmicos:</strong> <a href="https://github.com/arthurgxtz-exe/Programacao-Orientada-a-Objetos-POO">Java</a> e <a href="https://github.com/arthurgxtz-exe/Estrutura-de-Dados-I-e-II">C</a>.
 
 </td>
 <td align="center" width="30%">
